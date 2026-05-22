@@ -1,0 +1,719 @@
+voici du tex brut
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEELENS | Luxury Streetwear & Sneakers</title>
+    
+    <!-- Google Fonts pou stil Trap/Luxe la -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Syne:wght@800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS dirèkteman pou nou ka kòmanse style rapid -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+        }
+        .font-trap {
+            font-family: 'Syne', sans-serif;
+        }
+        .gold-glow {
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+        }
+    </style>
+</head>
+<body class="text-white selection:bg-[#D4AF37] selection:text-black overflow-x-hidden">
+
+    <!-- =========== 1. NAVBAR (LOGO GEELENS) =========== -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#050505]/80 backdrop-blur-md border-b border-white/5 px-6 py-4 flex items-center justify-between">
+        <div class="hidden md:flex items-center gap-6 text-[10px] uppercase tracking-widest font-bold text-gray-400">
+            <a href="#shop" class="hover:text-[#D4AF37] transition-colors">Rad</a>
+            <a href="#sneakers" class="hover:text-[#D4AF37] transition-colors">Tenis</a>
+            <a href="#akseswa" class="hover:text-[#D4AF37] transition-colors">Akseswa</a>
+        </div>
+
+        <!-- LOGO PREMYE KLAS -->
+        <div class="text-center">
+            <h1 class="font-trap text-2xl md:text-3xl font-black tracking-[0.3em] uppercase text-white gold-glow">
+                GEELENS<span class="text-[#D4AF37]">.</span>
+            </h1>
+        </div>
+
+        <!-- IKÒN AKSYON YO -->
+        <div class="flex items-center gap-4 text-xs tracking-widest uppercase font-bold text-gray-400">
+            <button class="hover:text-[#D4AF37] cursor-pointer">Chèche</button>
+            <button class="hover:text-[#D4AF37] cursor-pointer relative">
+                Panye (0)
+            </button>
+        </div>
+    </nav>
+
+    <!-- =========== 2. GWO BANNÈ (HERO SECTION) =========== -->
+    <section class="relative h-screen w-full flex items-center justify-center text-center px-4 overflow-hidden">
+        <!-- Background efè lonbraj ak gri fonse -->
+        <div class="absolute inset-0 bg-radial from-[#1a1a1a] via-[#050505] to-[#020202] opacity-80"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <span class="text-[10px] font-bold tracking-[0.4em] uppercase text-[#D4AF37] bg-[#D4AF37]/10 px-4 py-1.5 rounded-full inline-block mb-6 border border-[#D4AF37]/20">
+                LIMITED DROP // ESTIL GANG & LUXE
+            </span>
+            <h2 class="font-trap text-5xl md:text-8xl font-black tracking-tighter uppercase text-white mb-6 leading-none">
+                FEAR NO <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-500 to-[#D4AF37]">LIMITS</span>
+            </h2>
+            <p class="text-gray-400 uppercase tracking-widest text-xs max-w-md mx-auto mb-8 leading-relaxed">
+                Koleksyon rad ak tenis eksklizif ki metrize lari a.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#shop" class="w-full sm:w-auto px-8 py-4 bg-[#D4AF37] text-black font-bold uppercase text-xs tracking-widest hover:bg-white transition-all duration-300 text-center">
+                    Achte Kounye a
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========== 3. PAJ LÒT SEKSYON YO (AP PARÈT LA) =========== -->
+    <main id="shop" class="py-20 max-w-7xl mx-auto px-4 text-center">
+        <p class="text-gray-600 text-xs tracking-widest uppercase">Pwodwi yo ap monte isit la nan pwochen etap la...</p>
+    </main>
+
+</body>
+</html>
+<!-- =========== SEKSYON KOLEKSYON AK FILTRE (FOTO + PRI + DETAY) =========== -->
+    <main class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row gap-10">
+            
+            <!-- A. BAR FILTRE (SOU KOTE POU LAPTOP / ANLÈ POU TELEFÒN) -->
+            <aside class="w-full lg:w-64 shrink-0 bg-[#0b0b0b] p-6 border border-white/5 rounded-sm h-fit">
+                <h3 class="font-trap text-sm tracking-widest uppercase text-white mb-6 pb-2 border-b border-white/10">Filtre Pwodwi</h3>
+                
+                <!-- 1. Kategori -->
+                <div class="mb-6">
+                    <h4 class="text-xs uppercase font-bold text-[#D4AF37] tracking-wider mb-3">Kategori</h4>
+                    <div class="space-y-2 text-xs text-gray-400">
+                        <label class="flex items-center gap-2 cursor-pointer hover:text-white"><input type="checkbox" checked class="accent-[#D4AF37]"> Tout Koleksyon an</label>
+                        <label class="flex items-center gap-2 cursor-pointer hover:text-white"><input type="checkbox" class="accent-[#D4AF37]"> Hoodies</label>
+                        <label class="flex items-center gap-2 cursor-pointer hover:text-white"><input type="checkbox" class="accent-[#D4AF37]"> T-Shirts</label>
+                        <label class="flex items-center gap-2 cursor-pointer hover:text-white"><input type="checkbox" class="accent-[#D4AF37]"> Jeans</label>
+                        <label class="flex items-center gap-2 cursor-pointer hover:text-white"><input type="checkbox" class="accent-[#D4AF37]"> Tenis</label>
+                    </div>
+                </div>
+
+                <!-- 2. Gwosè (Sizes) -->
+                <div class="mb-6">
+                    <h4 class="text-xs uppercase font-bold text-[#D4AF37] tracking-wider mb-3">Gwosè</h4>
+                    <div class="grid grid-cols-4 gap-2 text-center text-xs font-bold">
+                        <button class="p-2 bg-[#111] border border-white/5 hover:border-[#D4AF37] text-white">S</button>
+                        <button class="p-2 bg-[#D4AF37] text-black">M</button>
+                        <button class="p-2 bg-[#111] border border-white/5 hover:border-[#D4AF37] text-white">L</button>
+                        <button class="p-2 bg-[#111] border border-white/5 hover:border-[#D4AF37] text-white">XL</button>
+                        <button class="p-2 bg-[#111] border border-white/5 hover:border-[#D4AF37] text-white">41</button>
+                        <button class="p-2 bg-[#111] border border-white/5 hover:border-[#D4AF37] text-white">42</button>
+                        <button class="p-2 bg-[#111] border border-white/5 hover:border-[#D4AF37] text-white">43</button>
+                        <button class="p-2 bg-[#111] border border-white/5 hover:border-[#D4AF37] text-white">44</button>
+                    </div>
+                </div>
+
+                <!-- 3. Koulè -->
+                <div class="mb-6">
+                    <h4 class="text-xs uppercase font-bold text-[#D4AF37] tracking-wider mb-3">Koulè</h4>
+                    <div class="flex gap-3">
+                        <button class="w-6 h-6 rounded-full bg-black border border-white/40 ring-2 ring-[#D4AF37]" title="Nwa"></button>
+                        <button class="w-6 h-6 rounded-full bg-[#1a1a1a] border border-white/10" title="Gri Fonse"></button>
+                        <button class="w-6 h-6 rounded-full bg-[#D4AF37]" title="Lò"></button>
+                        <button class="w-6 h-6 rounded-full bg-white" title="Blan"></button>
+                    </div>
+                </div>
+
+                <!-- 4. Filtre Pri -->
+                <div>
+                    <h4 class="text-xs uppercase font-bold text-[#D4AF37] tracking-wider mb-3">Maksimòm Pri</h4>
+                    <input type="range" min="50" max="500" value="350" class="w-full accent-[#D4AF37]">
+                    <div class="flex justify-between text-[11px] text-gray-500 mt-1">
+                        <span>$50 USD</span>
+                        <span class="text-white font-bold">$350 USD</span>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- B. GRIDO PWODWI YO AK FOTO REYÈL -->
+            <section class="flex-1">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <!-- RAD 1: HOODIE PREMIUM -->
+                    <div class="bg-[#0b0b0b] border border-white/5 p-4 rounded-sm transition-all duration-300 hover:border-[#D4AF37]/50 group">
+                        <div class="w-full h-96 bg-[#111] overflow-hidden relative mb-4">
+                            <span class="absolute top-3 left-3 bg-[#D4AF37] text-black font-black text-[9px] uppercase tracking-widest px-2 py-1 z-10">NEW</span>
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80" alt="GEELENS Luxury Hoodie" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                        </div>
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-sm tracking-wider uppercase text-white group-hover:text-[#D4AF37] transition-colors">GEELENS "OVERSIZE" HOODIE</h4>
+                            <span class="text-[#D4AF37] font-black text-sm">$135</span>
+                        </div>
+                        <p class="text-xs text-gray-500 mb-4">Nwa fonse, koton 460GSM trè lou. Logo an lò bwode devan.</p>
+                        <button class="w-full bg-transparent border border-white/10 text-white font-bold py-3 text-[10px] uppercase tracking-widest transition-all duration-300 hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] cursor-pointer">
+                            Ajoute nan Panye
+                        </button>
+                    </div>
+
+                    <!-- RAD 2: TENIS VIPER BLACK/GOLD -->
+                    <div class="bg-[#0b0b0b] border border-white/5 p-4 rounded-sm transition-all duration-300 hover:border-[#D4AF37]/50 group">
+                        <div class="w-full h-96 bg-[#111] overflow-hidden relative mb-4">
+                            <span class="absolute top-3 left-3 bg-red-600 text-white font-black text-[9px] uppercase tracking-widest px-2 py-1 z-10">LIMITÉ</span>
+                            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=80" alt="GEELENS Trap Sneakers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                        </div>
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-sm tracking-wider uppercase text-white group-hover:text-[#D4AF37] transition-colors">GEELENS "VIPER" RUNNER</h4>
+                            <span class="text-[#D4AF37] font-black text-sm">$280</span>
+                        </div>
+                        <p class="text-xs text-gray-500 mb-4">Tenis kous streetwear, semèl konfòtab ak detay lò "Chunky style".</p>
+                        <button class="w-full bg-transparent border border-white/10 text-white font-bold py-3 text-[10px] uppercase tracking-widest transition-all duration-300 hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] cursor-pointer">
+                            Ajoute nan Panye
+                        </button>
+                    </div>
+
+                    <!-- RAD 3: T-SHIRT LUXE GANG -->
+                    <div class="bg-[#0b0b0b] border border-white/5 p-4 rounded-sm transition-all duration-300 hover:border-[#D4AF37]/50 group">
+                        <div class="w-full h-96 bg-[#111] overflow-hidden relative mb-4">
+                            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=80" alt="GEELENS Core Tee" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                        </div>
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-sm tracking-wider uppercase text-white group-hover:text-[#D4AF37] transition-colors">GEELENS "GRAPHIC" TEE</h4>
+                            <span class="text-[#D4AF37] font-black text-sm">$65</span>
+                        </div>
+                        <p class="text-xs text-gray-500 mb-4">T-shirt nwa premium ak enprime "Vintage Trap aesthetics" sou li.</p>
+                        <button class="w-full bg-transparent border border-white/10 text-white font-bold py-3 text-[10px] uppercase tracking-widest transition-all duration-300 hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] cursor-pointer">
+                            Ajoute nan Panye
+                        </button>
+                    </div>
+
+                    <!-- RAD 4: JEANS STACKED -->
+                    <div class="bg-[#0b0b0b] border border-white/5 p-4 rounded-sm transition-all duration-300 hover:border-[#D4AF37]/50 group">
+                        <div class="w-full h-96 bg-[#111] overflow-hidden relative mb-4">
+                            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80" alt="GEELENS Jeans" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                        </div>
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-sm tracking-wider uppercase text-white group-hover:text-[#D4AF37] transition-colors">STREET STACKED DENIM</h4>
+                            <span class="text-[#D4AF37] font-black text-sm">$140</span>
+                        </div>
+                        <p class="text-xs text-gray-500 mb-4">Jeans gri fonse chire nan jenou, pafè pou w mete ak tenis yo.</p>
+                        <button class="w-full bg-transparent border border-white/10 text-white font-bold py-3 text-[10px] uppercase tracking-widest transition-all duration-300 hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] cursor-pointer">
+                            Ajoute nan Panye
+                        </button>
+                    </div>
+
+                    <!-- RAD 5: SNEAKERS HIGH TOP -->
+                    <div class="bg-[#0b0b0b] border border-white/5 p-4 rounded-sm transition-all duration-300 hover:border-[#D4AF37]/50 group">
+                        <div class="w-full h-96 bg-[#111] overflow-hidden relative mb-4">
+                            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80" alt="GEELENS Boots" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                        </div>
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-sm tracking-wider uppercase text-white group-hover:text-[#D4AF37] transition-colors">"HAUTE" STREET SNEAKER</h4>
+                            <span class="text-[#D4AF37] font-black text-sm">$320</span>
+                        </div>
+                        <p class="text-xs text-gray-500 mb-4">Tenis wo (high-top) an kui syèd ak koton lou, vibe mòd liksye Gucci/Jordan.</p>
+                        <button class="w-full bg-transparent border border-white/10 text-white font-bold py-3 text-[10px] uppercase tracking-widest transition-all duration-300 hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] cursor-pointer">
+                            Ajoute nan Panye
+                        </button>
+                    </div>
+
+                    <!-- RAD 6: HOODIE GRI FONSE -->
+                    <div class="bg-[#0b0b0b] border border-white/5 p-4 rounded-sm transition-all duration-300 hover:border-[#D4AF37]/50 group">
+                        <div class="w-full h-96 bg-[#111] overflow-hidden relative mb-4">
+                            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80" alt="GEELENS Grey Hoodie" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 opacity-90 group-hover:opacity-100">
+                        </div>
+                        <div class="flex justify-between items-start mb-1">
+                            <h4 class="font-bold text-sm tracking-wider uppercase text-white group-hover:text-[#D4AF37] transition-colors">GEELENS "DARK GREY" ZIP</h4>
+                            <span class="text-[#D4AF37] font-black text-sm">$150</span>
+                        </div>
+                        <p class="text-xs text-gray-500 mb-4">Hoodie zip gri fonse ak gwo zip metalik. Style trè gang ak fashion.</p>
+                        <button class="w-full bg-transparent border border-white/10 text-white font-bold py-3 text-[10px] uppercase tracking-widest transition-all duration-300 hover:bg-[#D4AF37] hover:text-black hover:border-[#D4AF37] cursor-pointer">
+                            Ajoute nan Panye
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+    v<section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="text-center mb-16">
+        <h2 class="font-trap text-4xl md:text-6xl font-black tracking-tighter uppercase text-white leading-none">
+            LUXE <span class="text-[#D4AF37]">KATEL</span>
+        </h2>
+        <p class="text-[10px] tracking-[0.5em] text-gray-500 uppercase mt-2 italic">“Street Luxury Never Dies”</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <div class="product-card tshirt bg-[#0d0d0d] border border-white/5 p-4 relative group overflow-hidden">
+            <div class="w-full h-[400px] bg-[#111] overflow-hidden relative mb-4">
+                <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60 z-10"></div>
+                <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=600&q=80" alt="LK Oversize" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <span class="absolute bottom-4 left-4 z-20 bg-black/80 text-[#D4AF37] border border-[#D4AF37]/30 text-[9px] px-2 py-1 font-bold">LK SIGNATURE</span>
+            </div>
+            <div class="flex justify-between items-center mb-1">
+                <h4 class="font-bold text-sm tracking-widest text-white uppercase">MAYO OVERSIZE "LK" GOLD</h4>
+                <span class="text-[#D4AF37] font-black">$85</span>
+            </div>
+            <p class="text-[10px] text-gray-500 uppercase tracking-tighter mb-4">Koton 300g, Logo LK an lò nan kòl.</p>
+            <button class="w-full py-3 bg-white/5 border border-white/10 text-white text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-[#D4AF37] hover:text-black transition-all">Ajoute nan Panye</button>
+        </div>
+
+        <div class="product-card pantalon bg-[#0d0d0d] border border-white/5 p-4 relative group overflow-hidden">
+            <div class="w-full h-[400px] bg-[#111] overflow-hidden relative mb-4">
+                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80" alt="LK Pants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute top-4 right-4 z-20 flex flex-col gap-2">
+                    <span class="bg-black p-1 border border-white/10 text-[8px] text-white uppercase">Zip Design</span>
+                </div>
+            </div>
+            <div class="flex justify-between items-center mb-1">
+                <h4 class="font-bold text-sm tracking-widest text-white uppercase">LK STACKED ZIP PANTS</h4>
+                <span class="text-[#D4AF37] font-black">$195</span>
+            </div>
+            <p class="text-[10px] text-gray-500 uppercase tracking-tighter mb-4">Slim fit ak chèn metalik ak zip "Luxe Katel".</p>
+            <button class="w-full py-3 bg-white/5 border border-white/10 text-white text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-[#D4AF37] hover:text-black transition-all">Ajoute nan Panye</button>
+        </div>
+
+        <div class="product-card kepi bg-[#0d0d0d] border border-white/5 p-4 relative group overflow-hidden">
+            <div class="w-full h-[400px] bg-[#111] overflow-hidden relative mb-4">
+                <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=600&q=80" alt="LK Cap" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+            </div>
+            <div class="flex justify-between items-center mb-1">
+                <h4 class="font-bold text-sm tracking-widest text-white uppercase">LK TRUCKER GOLD CAP</h4>
+                <span class="text-[#D4AF37] font-black">$55</span>
+            </div>
+            <p class="text-[10px] text-gray-500 uppercase tracking-tighter mb-4">Logo brode ak fil lò 24K style. Premium fit.</p>
+            <button class="w-full py-3 bg-white/5 border border-white/10 text-white text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-[#D4AF37] hover:text-black transition-all">Ajoute nan Panye</button>
+        </div>
+
+        <div class="product-card tenis bg-[#0d0d0d] border border-white/5 p-4 relative group overflow-hidden">
+            <div class="w-full h-[400px] bg-[#111] overflow-hidden relative mb-4 text-center">
+                <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600&q=80" alt="LK Sneakers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="absolute top-0 left-0 w-full bg-[#D4AF37] text-black text-[9px] font-black py-1 uppercase">Sold Out Soon</div>
+            </div>
+            <div class="flex justify-between items-center mb-1">
+                <h4 class="font-bold text-sm tracking-widest text-white uppercase">LK "PHANTOM" GOLD SNEAKER</h4>
+                <span class="text-[#D4AF37] font-black">$350</span>
+            </div>
+            <p class="text-[10px] text-gray-500 uppercase tracking-tighter mb-4">Semèl epè, kui nwa ak detay lò. Urban Rich lifestyle.</p>
+            <button class="w-full py-3 bg-white/5 border border-white/10 text-white text-[10px] font-bold uppercase tracking-[0.2em] hover:bg-[#D4AF37] hover:text-black transition-all">Ajoute nan Panye</button>
+        </div>
+
+    </div>
+</section>
+<script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.product-card');
+
+    filterButtons.forEach(btn => {
+        btn.addEventListener('change', () => {
+            const filterValue = btn.getAttribute('data-filter');
+            
+            cards.forEach(card => {
+                if (filterValue === 'all') {
+                    card.classList.remove('hidden');
+                } else if (card.classList.contains(filterValue)) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        });
+    });
+</script>
+
+<style>
+    .hidden { display: none !important; }
+    /* Efè Neon pou Vibe Trap la */
+    .product-card:hover {
+        box-shadow: 0 0 30px rgba(212, 175, 55, 0.1);
+    }
+</style>
+<div class="w-full h-[400px] relative overflow-hidden my-20">
+    <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=1200&q=80" class="w-full h-full object-cover opacity-40">
+    <div class="absolute inset-0 bg-gradient-to-b from-[#050505] via-transparent to-[#050505]"></div>
+    <div class="absolute inset-0 flex flex-col justify-center items-center">
+        <h2 class="text-[#D4AF37] text-4xl font-black italic tracking-tighter gold-glow">THE COLLECTION</h2>
+        <p class="text-white text-[10px] tracking-[0.8em] uppercase opacity-50">Luxe Katel Motors x Fashion</p>
+    </div>
+</div>
+<div class="space-y-2 text-xs text-gray-400" id="category-filters">
+    <label class="flex items-center gap-2 cursor-pointer hover:text-white">
+        <input type="radio" name="cat" data-filter="all" checked class="filter-btn accent-[#D4AF37]"> Tout Koleksyon an
+    </label>
+    <label class="flex items-center gap-2 cursor-pointer hover:text-white">
+        <input type="radio" name="cat" data-filter="tshirt" class="filter-btn accent-[#D4AF37]"> Mayo Oversize
+    </label>
+    <label class="flex items-center gap-2 cursor-pointer hover:text-white">
+        <input type="radio" name="cat" data-filter="pantalon" class="filter-btn accent-[#D4AF37]"> Pantalon
+    </label>
+    <label class="flex items-center gap-2 cursor-pointer hover:text-white">
+        <input type="radio" name="cat" data-filter="tenis" class="filter-btn accent-[#D4AF37]"> Tenis Luxe
+    </label>
+    <label class="flex items-center gap-2 cursor-pointer hover:text-white">
+        <input type="radio" name="cat" data-filter="kepi" class="filter-btn accent-[#D4AF37]"> Kèpi Premium
+    </label>
+</div>
+<script>
+    // 1. Nou pran tout bouton filtre yo ak tout rad yo
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+
+    // 2. Nou koute lè itilizatè a chanje opsyon an
+    filterButtons.forEach(button => {
+        button.addEventListener('change', () => {
+            const filterValue = button.getAttribute('data-filter');
+
+            productCards.forEach(card => {
+                // Si nou chwazi "all", nou montre tout rad yo
+                if (filterValue === 'all') {
+                    card.style.display = 'block';
+                    card.classList.add('animate-fade-in'); // Ti animasyon dous
+                } 
+                // Si rad la gen klas kategori nou chwazi a, nou montre l
+                else if (card.classList.contains(filterValue)) {
+                    card.style.display = 'block';
+                    card.classList.add('animate-fade-in');
+                } 
+                // Sinon, nou kache l
+                else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+
+    // Filtre pou Pri (Opsyonèl si w vle l mache kounye a)
+    const priceRange = document.querySelector('input[type="range"]');
+    const priceDisplay = priceRange.parentElement.querySelector('.font-bold');
+
+    priceRange.addEventListener('input', (e) => {
+        const maxPrice = e.target.value;
+        priceDisplay.innerText = `$${maxPrice} USD`;
+
+        productCards.forEach(card => {
+            // Nou pran pri a nan tèks la (egz: "$85") epi nou retire "$" la
+            const productPrice = parseFloat(card.querySelector('.text-[#D4AF37]').innerText.replace('$', ''));
+            
+            if (productPrice <= maxPrice) {
+                card.style.opacity = '1';
+                card.style.pointerEvents = 'auto';
+            } else {
+                card.style.opacity = '0.1'; // Li pa disparèt nèt men li vin flou (vibe luxe)
+                card.style.pointerEvents = 'none';
+            }
+        });
+    });
+</script>
+
+<style>
+    /* Ti animasyon pou rad yo parèt dous lè w filtre */
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+        animation: fadeIn 0.4s ease-out forwards;
+    }
+</style>
+<div id="cart-sidebar" class="fixed top-0 right-0 h-full w-full md:w-[400px] bg-[#0a0a0a] border-l border-white/10 z-[100] translate-x-full transition-transform duration-500 p-6 flex flex-col">
+    <div class="flex justify-between items-center border-b border-white/5 pb-4 mb-6">
+        <h3 class="font-trap text-lg uppercase font-black text-white">Panye Ou <span class="text-[#D4AF37]" id="cart-count-title">(0)</span></h3>
+        <button onclick="toggleCart()" class="text-gray-500 hover:text-white cursor-pointer uppercase text-[10px] tracking-widest">Fèmen</button>
+    </div>
+
+    <div id="cart-items" class="flex-1 overflow-y-auto space-y-6">
+        <p class="text-gray-600 text-xs text-center mt-10 uppercase tracking-widest">Panye a vid...</p>
+    </div>
+
+    <div class="border-t border-white/10 pt-6 mt-6">
+        <div class="flex justify-between items-center mb-6">
+            <span class="text-xs uppercase text-gray-400 tracking-widest">Total</span>
+            <span class="text-xl font-black text-[#D4AF37]" id="cart-total">$0.00</span>
+        </div>
+        <button onclick="openCheckout()" class="w-full bg-[#D4AF37] text-black font-black py-4 uppercase text-xs tracking-[0.2em] hover:bg-white transition-all">Peye Kounye a</button>
+    </div>
+</div>
+
+<div id="checkout-modal" class="fixed inset-0 bg-black/95 z-[200] hidden flex items-center justify-center p-4 backdrop-blur-md">
+    <div class="bg-[#0d0d0d] border border-[#D4AF37]/30 p-8 max-w-md w-full rounded-sm">
+        <h2 class="font-trap text-2xl text-white font-black uppercase mb-2 text-center">LUXE <span class="text-[#D4AF37]">CHECKOUT</span></h2>
+        <p class="text-[9px] text-gray-500 text-center uppercase tracking-[0.3em] mb-8 italic">GEELENS — Street Luxury Never Dies</p>
+
+        <form id="payment-form" class="space-y-4">
+            <input type="text" placeholder="Non Konplè" class="w-full bg-[#111] border border-white/5 p-3 text-xs text-white outline-none focus:border-[#D4AF37]">
+            <input type="text" placeholder="Adrès Livrezon (Haiti, Port-au-Prince...)" class="w-full bg-[#111] border border-white/5 p-3 text-xs text-white outline-none focus:border-[#D4AF37]">
+            
+            <h4 class="text-[10px] uppercase font-bold text-gray-400 tracking-widest pt-4">Metòd Peman</h4>
+            <div class="grid grid-cols-2 gap-3">
+                <label class="bg-[#111] border border-white/5 p-3 flex flex-col items-center gap-2 cursor-pointer hover:border-[#D4AF37] transition-all">
+                    <input type="radio" name="pay" value="moncash" class="accent-[#D4AF37]">
+                    <span class="text-[10px] uppercase font-bold">MonCash</span>
+                </label>
+                <label class="bg-[#111] border border-white/5 p-3 flex flex-col items-center gap-2 cursor-pointer hover:border-[#D4AF37] transition-all">
+                    <input type="radio" name="pay" value="visa" class="accent-[#D4AF37]">
+                    <span class="text-[10px] uppercase font-bold">Visa / Card</span>
+                </label>
+            </div>
+            
+            <button type="button" onclick="confirmOrder()" class="w-full bg-white text-black font-black py-4 mt-6 uppercase text-xs tracking-widest hover:bg-[#D4AF37] transition-all">Konfime Kòmand an</button>
+            <button type="button" onclick="closeCheckout()" class="w-full text-gray-600 text-[9px] uppercase tracking-widest mt-2">Anile</button>
+        </form>
+    </div>
+</div>
+<script>
+    // --- 1. JENERAL SETTINGS ---
+    let cart = [];
+    const cartSidebar = document.getElementById('cart-sidebar');
+    const cartItemsContainer = document.getElementById('cart-items');
+    const cartTotalDisplay = document.getElementById('cart-total');
+    const cartCountTitle = document.getElementById('cart-count-title');
+
+    // --- 2. FONKSYON POU LOUVRI/FÈMEN PANYE ---
+    function toggleCart() {
+        if (cartSidebar.classList.contains('translate-x-full')) {
+            cartSidebar.classList.remove('translate-x-full');
+        } else {
+            cartSidebar.classList.add('translate-x-full');
+        }
+    }
+
+    // --- 3. LOJIK POU AJOUTE NAN PANYE ---
+    // Nou koute tout klik sou paj la, si se yon bouton "Ajoute nan Panye" nou aji
+    document.addEventListener('click', function(e) {
+        if (e.target && e.target.innerText === 'AJOUTE NAN PANYE') {
+            const btn = e.target;
+            const card = btn.closest('.product-card'); // Jwenn paran rad la
+            
+            if (card) {
+                const name = card.querySelector('h4').innerText;
+                const priceText = card.querySelector('.text-[#D4AF37]').innerText;
+                const price = parseFloat(priceText.replace('$', ''));
+                const img = card.querySelector('img').src;
+
+                // Ajoute nan lis la
+                cart.push({ name, price, img });
+                
+                // Mizajou UI
+                updateCartUI();
+                
+                // Ouvri panye a pou montre l ajoute
+                if (cartSidebar.classList.contains('translate-x-full')) {
+                    toggleCart();
+                }
+            }
+        }
+    });
+
+    // --- 4. MIZAJOU PAJ PANYE A ---
+    function updateCartUI() {
+        cartItemsContainer.innerHTML = '';
+        let total = 0;
+
+        if (cart.length === 0) {
+            cartItemsContainer.innerHTML = '<p class="text-gray-600 text-xs text-center mt-10 uppercase tracking-widest">Panye a vid...</p>';
+        } else {
+            cart.forEach((item, index) => {
+                total += item.price;
+                cartItemsContainer.innerHTML += `
+                    <div class="flex items-center gap-4 border-b border-white/5 pb-4 animate-fade-in">
+                        <img src="${item.img}" class="w-16 h-16 object-cover border border-white/10">
+                        <div class="flex-1">
+                            <h5 class="text-[10px] font-bold uppercase tracking-widest text-white">${item.name}</h5>
+                            <p class="text-[#D4AF37] text-xs font-bold">$${item.price}</p>
+                        </div>
+                        <button onclick="removeFromCart(${index})" class="text-red-800 text-[9px] uppercase font-black hover:text-white transition-colors">Retire</button>
+                    </div>
+                `;
+            });
+        }
+
+        cartTotalDisplay.innerText = `$${total.toFixed(2)}`;
+        cartCountTitle.innerText = `(${cart.length})`;
+        
+        // Mizajou bouton panye nan Navbar a si l egziste
+        const navCartBtn = document.querySelector('nav button.relative');
+        if (navCartBtn) {
+            navCartBtn.innerHTML = `Panye (${cart.length})`;
+        }
+    }
+
+    // --- 5. RETIRE ATIK ---
+    function removeFromCart(index) {
+        cart.splice(index, 1);
+        updateCartUI();
+    }
+
+    // --- 6. LOJIK FILTRE YO (FIXED) ---
+    const filterInputs = document.querySelectorAll('.filter-btn');
+    
+    filterInputs.forEach(input => {
+        input.addEventListener('change', function() {
+            const category = this.getAttribute('data-filter');
+            const allCards = document.querySelectorAll('.product-card');
+
+            allCards.forEach(card => {
+                if (category === 'all') {
+                    card.style.display = 'block';
+                } else if (card.classList.contains(category)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+
+    // --- 7. CHECKOUT ---
+    function openCheckout() {
+        if (cart.length === 0) {
+            alert("Panye w vid, ajoute yon rad LUXE KATEL anvan!");
+            return;
+        }
+        document.getElementById('checkout-modal').classList.remove('hidden');
+    }
+
+    function closeCheckout() {
+        document.getElementById('checkout-modal').classList.add('hidden');
+    }
+
+    function confirmOrder() {
+        const method = document.querySelector('input[name="pay"]:checked')?.value;
+        if (!method) return alert("Chwazi si w ap peye ak MonCash oswa Visa!");
+
+        alert("Kòmand LUXE KATEL ou anrejistre! N ap kontakte w pou livrezon.");
+        cart = [];
+        updateCartUI();
+        closeCheckout();
+        if (!cartSidebar.classList.contains('translate-x-full')) {
+            toggleCart();
+        }
+    }
+</script>
+<script>
+    // 1. Inisyalize Panye a
+    let panye = [];
+    const panyeSidebar = document.getElementById('cart-sidebar');
+    const lisAtikPanye = document.getElementById('cart-items');
+    const totalDisplay = document.getElementById('cart-total');
+    const panyeTitle = document.getElementById('cart-count-title');
+
+    // 2. Fonksyon pou ouvri ak fèmen panye a
+    function toggleCart() {
+        panyeSidebar.classList.toggle('translate-x-full');
+    }
+
+    // 3. Fonksyon pou ajoute yon rad nan panye a
+    // Nou itilize "Event Delegation" pou koute tout klik sou paj la
+    document.addEventListener('click', function(event) {
+        // Tcheke si sa itilizatè a klike a se bouton "Ajoute nan Panye" la
+        if (event.target.classList.contains('ajoute-panye-btn') || event.target.innerText === 'AJOUTE NAN PANYE') {
+            
+            // Jwenn bwat rad la (product-card) ki paran bouton an
+            const bwatRad = event.target.closest('.product-card');
+            
+            if (bwatRad) {
+                // Pran enfòmasyon rad la
+                const nonRad = bwatRad.querySelector('h4').innerText;
+                const priTeks = bwatRad.querySelector('.text-[#D4AF37]').innerText;
+                const pri = parseFloat(priTeks.replace('$', ''));
+                const fotoRad = bwatRad.querySelector('img').src;
+
+                // Kreye objè rad la
+                const atikNouvo = {
+                    non: nonRad,
+                    pri: pri,
+                    foto: fotoRad,
+                    id: Date.now() // Yon ID inik pou nou ka retire l apre sa
+                };
+
+                // Mete l nan lis panye a
+                panye.push(atikNouvo);
+
+                // Rafrechi sa k parèt nan panye a
+                updatePanyeUI();
+
+                // Ouvri panye a otomatikman pou kliyan an wè l
+                if (panyeSidebar.classList.contains('translate-x-full')) {
+                    toggleCart();
+                }
+            }
+        }
+    });
+
+    // 4. Fonksyon pou mete panye a ajou nan ekran an
+    function updatePanyeUI() {
+        // Netwaye panye a anvan nou remete atik yo
+        lisAtikPanye.innerHTML = '';
+        let totalLajan = 0;
+
+        if (panye.length === 0) {
+            lisAtikPanye.innerHTML = '<p class="text-gray-600 text-[10px] text-center mt-20 uppercase tracking-[0.2em]">Panye a vid pou kounye a...</p>';
+        } else {
+            panye.forEach((atik, index) => {
+                totalLajan += atik.pri;
+                lisAtikPanye.innerHTML += `
+                    <div class="flex items-center gap-4 border-b border-white/5 pb-4 mb-4 animate-in fade-in slide-in-from-right-5 duration-300">
+                        <img src="${atik.foto}" class="w-16 h-16 object-cover border border-white/10 rounded-sm">
+                        <div class="flex-1">
+                            <h5 class="text-[10px] font-bold uppercase tracking-widest text-white leading-tight">${atik.non}</h5>
+                            <p class="text-[#D4AF37] text-xs font-black mt-1">$${atik.pri.toFixed(2)}</p>
+                        </div>
+                        <button onclick="retireNanPanye(${index})" class="text-gray-500 hover:text-red-600 text-[9px] font-bold uppercase transition-colors">
+                            Retire
+                        </button>
+                    </div>
+                `;
+            });
+        }
+
+        // Mete total la ak kantite atik yo
+        totalDisplay.innerText = `$${totalLajan.toFixed(2)}`;
+        panyeTitle.innerText = `(${panye.length})`;
+        
+        // Si w gen yon bouton panye nan Navbar a, n ap mete l ajou tou
+        const navCartBtn = document.querySelector('nav button.relative');
+        if (navCartBtn) {
+            navCartBtn.innerHTML = `Panye (${panye.length})`;
+        }
+    }
+
+    // 5. Fonksyon pou retire yon rad nan panye a
+    window.retireNanPanye = function(index) {
+        panye.splice(index, 1);
+        updatePanyeUI();
+    };
+
+    // 6. Checkout ak Peman
+    window.openCheckout = function() {
+        if (panye.length === 0) {
+            alert("Panye w vid! Chwazi yon rad LUXE KATEL anvan.");
+            return;
+        }
+        document.getElementById('checkout-modal').classList.remove('hidden');
+    };
+
+    window.closeCheckout = function() {
+        document.getElementById('checkout-modal').classList.add('hidden');
+    };
+
+    window.confirmOrder = function() {
+        const metòd = document.querySelector('input[name="pay"]:checked');
+        if (!metòd) {
+            alert("Tanpri chwazi yon metòd peman (MonCash oswa Visa).");
+            return;
+        }
+        
+        alert("GEELENS ap trete kòmand ou an... Mèsi pou konfyans ou!");
+        panye = []; // Vide panye a apre peman
+        updatePanyeUI();
+        closeCheckout();
+        toggleCart();
+    };
+</script>
